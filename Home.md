@@ -1,4 +1,4 @@
-Welcome to the TLLDocs wiki!The Living Labyrinth - a modest proposal for a Minecraft Server
+The Living Labyrinth - a modest proposal for a Minecraft Server
  
      I want to do strange things to the SCS (Sponge Community Server). I plan to do something truly ... different. It will definitely stretch the boundaries of Sponge a bit. There are some very thorny issues to overcome regarding protection and ranking, and more …
      I've been negotiating with a few devs, including gravityfox, on how to enable some of the features I need. It looks eminently and imminently possible with FoxGuard, although some improvements in redstone tracking, and some more subtlety in the flags that handle it, would help immensely. I also grabbed the ear of permissions dev Luck (of LuckPerms), as I need to engineer a rather heavy handed way of changing groups - literally engineer :)  That may ring a bell with some, I've had this plan a long time. Now it can live.
