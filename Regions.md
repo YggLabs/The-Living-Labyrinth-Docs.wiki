@@ -1,8 +1,8 @@
-TLL will contain 4 primary region types these are set using grief prevention.  
+The Living Labyrinth should utilise 4 primary region types, which we hope to set using grief prevention.  
 # Wilderness
-PVP is on(might be an opt in system TBC) 
-No Block placement.  
-Used for areas outside Town,Dungeons and other building sites(IE the spawn).  
+Default area. Anywhere outside Towns, Dungeons and other protected sites.
+PVP is on (might be an opt in system TBC) 
+No Block breakage or placement.    
 # WIP Dungeon
 Explorers: should not be able to enter.
 Engineers: should be able to enter with permission from the Dungeon Owner. Building follows a similar system.  
@@ -14,4 +14,4 @@ PVP is optional at the engineers and staffs discretion.
 #Towns
 Are meant to be safe areas for explorers to interact and sell goods.  
 Explorers should not have build rights.  
-Engineers should have build rights in approved areas(customizing and building houses/shops for explorers ect,)  
+Engineers should have build rights in approved area s(customizing and building houses/shops for explorers etc.)  
