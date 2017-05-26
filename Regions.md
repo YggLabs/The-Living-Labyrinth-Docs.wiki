@@ -14,4 +14,4 @@ PVP is optional at the engineers and staffs discretion.
 #Towns
 Are meant to be safe areas for explorers to interact and sell goods.  
 Explorers should not have build rights.  
-Engineers should have build rights in approved area s(customizing and building houses/shops for explorers etc.)  
+Engineers should have build rights in approved areas (for customizing and building houses/shops for explorers etc.)  
