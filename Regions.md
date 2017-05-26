@@ -11,7 +11,7 @@ Admins/Mods: should be able to enter and modify as they see fit.
 Explorers can enter and interact with the dungeon.  
 Engineers should be able to look but not touch although in some cases on the request of the owner this can be revoked.  
 PVP is optional at the engineers and staffs discretion.  
-#Towns
+# Towns
 Are meant to be safe areas for explorers to interact and sell goods.  
 Explorers should not have build rights.  
 Engineers should have build rights in approved areas (for customizing and building houses/shops for explorers etc.)  
