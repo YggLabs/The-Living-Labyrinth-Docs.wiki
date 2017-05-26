@@ -2,7 +2,9 @@ The Living Labyrinth should utilise 4 primary region types, which we hope to set
 # Wilderness
 Default area. Anywhere outside Towns, Dungeons and other protected sites.
 PVP is on (might be an opt in system TBC) 
-No Block breakage or placement.    
+No Block breakage or placement.
+Engineers may select sites in Wilderness and create their own WIP dungeons.
+Possibly restrict this to an inner zone for low level Engineers?
 # WIP Dungeon
 Explorers: should not be able to enter.
 Engineers: should be able to enter with permission from the Dungeon Owner. Building follows a similar system.  
